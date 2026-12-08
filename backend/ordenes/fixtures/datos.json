@@ -1,0 +1,77 @@
+[
+{
+  "model": "ordenes.orden",
+  "pk": 1,
+  "fields": {
+    "folio": "OP-001",
+    "producto": "Tornillos",
+    "cantidad_planeada": 100,
+    "cantidad_producida": 100,
+    "estado": "completada",
+    "fecha_creacion": "2026-12-08T21:19:02.691Z"
+  }
+},
+{
+  "model": "ordenes.orden",
+  "pk": 2,
+  "fields": {
+    "folio": "OP-002",
+    "producto": "Tuercas",
+    "cantidad_planeada": 220,
+    "cantidad_producida": 0,
+    "estado": "pendiente",
+    "fecha_creacion": "2026-12-08T21:39:55.357Z"
+  }
+},
+{
+  "model": "ordenes.orden",
+  "pk": 3,
+  "fields": {
+    "folio": "OP-003",
+    "producto": "Rondanas",
+    "cantidad_planeada": 90,
+    "cantidad_producida": 50,
+    "estado": "en_proceso",
+    "fecha_creacion": "2026-12-08T21:40:10.293Z"
+  }
+},
+{
+  "model": "ordenes.orden",
+  "pk": 4,
+  "fields": {
+    "folio": "OP-004",
+    "producto": "Cepillos",
+    "cantidad_planeada": 250,
+    "cantidad_producida": 0,
+    "estado": "pendiente",
+    "fecha_creacion": "2026-12-08T21:40:54.031Z"
+  }
+},
+{
+  "model": "ordenes.avance",
+  "pk": 1,
+  "fields": {
+    "orden": 1,
+    "cantidad": 30,
+    "fecha_registro": "2026-12-08T21:37:57.263Z"
+  }
+},
+{
+  "model": "ordenes.avance",
+  "pk": 2,
+  "fields": {
+    "orden": 1,
+    "cantidad": 70,
+    "fecha_registro": "2026-12-08T21:38:19.388Z"
+  }
+},
+{
+  "model": "ordenes.avance",
+  "pk": 3,
+  "fields": {
+    "orden": 3,
+    "cantidad": 50,
+    "fecha_registro": "2026-12-08T21:41:11.796Z"
+  }
+}
+]

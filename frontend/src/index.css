@@ -1,0 +1,5 @@
+body { font-family: sans-serif; max-width: 700px; margin: auto; padding: 16px; }
+section { border: 1px solid #ccc; border-radius: 8px; padding: 12px; margin-top: 12px; }
+input, button { padding: 8px; margin: 4px; }
+progress { width: 100%; }
+.mensaje { background: #eef; color: #000; padding: 10px; }
