@@ -15,7 +15,7 @@ python manage.py loaddata datos
 python manage.py runserver
 
 
-## Frontend (en otra terminal :v se me olvidaba)
+## Frontend (en otra terminal)
 
 
 cd frontend
@@ -31,7 +31,6 @@ En la carpeta backend, con el entorno activado:
 
 
 python manage.py test
-
 
 ## Preguntas de análisis
 
