@@ -3,6 +3,17 @@
 Django, Django REST Framework, React y SQLite.
 Probado con Python 3.13 y Node 26.
 
+## Instalación y configuración
+
+Se necesita tener instalado Git, Python 3.13 y Node.js.
+
+```
+git clone https://github.com/joelcoki/produccion.git
+cd produccion
+```
+
+No requiere configuración adicional: usa SQLite y la base de datos se crea con `migrate`.
+
 ## Backend (Windows)
 
 ```
