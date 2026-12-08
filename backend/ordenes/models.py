@@ -17,7 +17,7 @@ class Orden(models.Model):
 
 
 class Avance(models.Model):
-    # Una orden tiene muchos avances cardinalidad 1 a muchos jaja esta vaina e seria goku
+    # Una orden tiene muchos avances 
     orden = models.ForeignKey(Orden, on_delete=models.PROTECT, related_name="avances")
     cantidad = models.PositiveIntegerField()
     fecha_registro = models.DateTimeField(auto_now_add=True)

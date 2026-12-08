@@ -7,7 +7,6 @@ def registrar_avance(orden_id, cantidad):
     # atomic: se guarda todo o nada
     with transaction.atomic():
         
-        # Aparta la orden mientras la actualizamos se debe de hacer asi, segun los RF
         orden = Orden.objects.select_for_update().get(id=orden_id)
 
         if type(cantidad) is not int or cantidad <= 0:
@@ -29,5 +28,4 @@ def registrar_avance(orden_id, cantidad):
         orden.save()
 
         return Avance.objects.create(orden=orden, cantidad=cantidad)
-    #Osea, si algo falla, no se guarda nada, ni la orden ni el avance.
-    #NOTA: requiere optimizacion .
+    
