@@ -8,7 +8,7 @@ from .serializers import OrdenSerializer, AvanceSerializer
 from .services import registrar_avance
 
 
-# Ver y crear ordenes :v
+# Ver y crear ordenes 
 class OrdenLista(generics.ListCreateAPIView):
     queryset = Orden.objects.all().order_by("-fecha_creacion")
     serializer_class = OrdenSerializer
